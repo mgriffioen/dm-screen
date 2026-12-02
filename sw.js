@@ -14,7 +14,7 @@
  * Bump VERSION when adding or renaming a campaign file so the new list is
  * precached; ordinary edits to existing files arrive on their own.
  */
-const VERSION = "last-resort-v26";
+const VERSION = "last-resort-v27";
 const CONTENT = [
   "00_README.md", "01_Story_Bible.md", "02_Session1_Millhaven.md", "03_Session2_Undercroft.md",
   "04_Session3_ShangriLa.md", "05_NPCs.md", "06_Monsters.md", "07_Puzzles.md", "08_Roll_Tables.md",
@@ -34,7 +34,7 @@ const MAPS = [
 // Each has a wide 960x480 cut in portraits/wide/ that is sent to the Echo's player screen
 // in place of the tall one (index.html sends portraits/wide/<name>.jpg whenever it exists).
 const PORTRAIT_NAMES = [
-  "gorian-dray", "auntie-fratelli", "baby-mimic", "truck", "brother-emmerick",
+  "gorian-dray", "auntie-fratelli", "baby-mimic", "truck", "jacques-vanordoh",
   "bullywugs", "content-guests", "lorrin-vaughn", "feast-mimics", "fishfolk",
   "gilded-hand-crew", "gorm", "groundskeepers", "heart-of-shangri-la", "ilsabet-quill", "king-chudley",
   "lantern-imps", "little-fessrik", "mira-fratelli", "old-bogwhistle-mossback", "oldmin-paulus",

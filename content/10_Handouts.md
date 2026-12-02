@@ -33,11 +33,12 @@ Player-facing cards for everything the party can find, win or be given. On the D
 - **Found:** Hidden in King Chudley's cushion throne
 > A cloudy green flask that smells of the sea, with a tiny fish floating inside. When you drink it, you can breathe underwater for **1 hour**.
 
-### Emberoak Sap
-- **Type:** Alchemical resin, rare
-- **Charges:** 1 dose per vial
-- **Found:** Brother Emmerick (1 dose), the Three Oaks steam hall (3 doses)
-> A stoppered vial of thick red resin that's warm to the touch, even in winter. Tapped from the petrified oaks of a forgotten people. A drop on the tongue burns like a live coal.
+### Pinnaq
+- **Type:** Alchemical spirit, rare
+- **Charges:** 1 dose per pot
+- **Found:** Brother Jacques Vanordoh (1 dose), the Three Oaks steam hall (3 doses)
+- **Also called:** pot of Pinnaq, pots of Pinnaq
+> A small ceramic pot in a polished blue glaze, its lid rising into a crown of stiff green-gold spikes. Inside sloshes a syrupy, acrid spirit, brewed by a forgotten people in a still among the petrified oaks. One sip burns all the way down like a live coal.
 >
 > **Drink:** take 1d4 fire damage; your head clears of any charm or comfort.
 > **Coat a weapon** (bonus action): +1d6 fire damage for 1 minute.
@@ -606,7 +607,7 @@ One card per lodge, handed over when a PC takes its bait in Session 3. Each one 
 
 ### The Book of Names
 - **Type:** Document
-- **Found:** Brother Emmerick
+- **Found:** Brother Jacques Vanordoh
 - **Also called:** book of names
 > A battered prayer book whose pages are filled, margin to margin, with the names of everyone who went looking for paradise and didn't come back.
 - **DM:** Dusty's character's name is in it, crossed out with the word "Returned."
@@ -650,7 +651,7 @@ One card per lodge, handed over when a PC takes its bait in Session 3. Each one 
 ### Dusty's Secret
 - **Type:** Sealed envelope (for Dusty only)
 - **Found:** Given before the weekend
-> Your character doesn't remember the last three years. You woke on the frozen riverbank outside Millhaven in a white robe with a gold spiral stitched on it, an empty glass vial in your fist, your mouth burning like you'd swallowed a coal.
+> Your character doesn't remember the last three years. You woke on the frozen riverbank outside Millhaven in a white robe with a gold spiral stitched on it, an empty little blue clay pot in your fist, its lid crowned with spikes, your mouth burning like you'd swallowed a coal.
 >
 > Sometimes you dream of a hill, a row of cabins, warm water, and a kind old man who never stops smiling. A line of verse comes to you at odd moments, though you don't know where you learned it: *"I hear it in the deep heart's core."*
 >
@@ -673,8 +674,8 @@ One card per lodge, handed over when a PC takes its bait in Session 3. Each one 
 ### Rubbing of the Three Oaks Carving
 - **Type:** Document
 - **Found:** Made by the players at the Three Oaks
-> A charcoal rubbing of an ancient carving: figures pour red liquid into a vast mouth, and the mouth recoils. Beneath it, a line of the old Undercroft script:
-> *"Fire of the oak, poured within. The Hungry Vale cannot swallow it."*
+> A charcoal rubbing of an ancient carving: figures tip small crowned pots into a vast mouth, and the mouth recoils. Beneath it, a line of the old Undercroft script:
+> *"Fire of the crowned pot, poured within. The Hungry Vale cannot swallow it."*
 
 ## Keepsakes
 

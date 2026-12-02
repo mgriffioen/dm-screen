@@ -96,14 +96,14 @@ The party needs to learn: **(A)** Shangri-La lies below the city, through the Un
 - At midnight the party is waiting at their chosen entrance with a careful plan… and the Undercroft takes them first (Scene 6).
 
 ### Thread 1 — Ham Point & the Brotherhood of the Returned
-**Ham Point** is a rocky headland at the north end of the harbor, crowded with **smokehouses**. The whole point smells of curing ham, hence the name. Its oldest building is a squat stone smokehouse, now home to the **Brotherhood of the Returned**: a handful of hollow-eyed, oddly sunburned people who went to Shangri-La and came back. Leader: **Brother Emmerick**.
+**Ham Point** is a rocky headland at the north end of the harbor, crowded with **smokehouses**. The whole point smells of curing ham, hence the name. Its oldest building is a squat stone smokehouse, now home to the **Brotherhood of the Returned**: a handful of hollow-eyed, oddly sunburned people who went to Shangri-La and came back. Leader: **Brother Jacques Vanordoh**. The others who come and go from the smokehouse: **Brother Simeon Kinge** (tall, silent, keeps the smoke fires), **Brother Jon Upsson** (counts everything twice, writes in the book of names), **Brother Stuart Fritzel** (jumpy, laughs too loud and then looks horrified that he did) and **"Evil" Bil Briegar** (scowling, scarred, guards the sea-stair door, and is the kindest of them; nobody remembers why they call him that, including him).
 - They live among the smell of roasting meat on purpose: it disgusts them, and that reminds them what happened.
 - They remember fragments: *"A hill. Lodges in a row."* *"There's a raft. Don't go down the yellow chute."* *"The old man's cart never leaves tracks."*
-- One of them stares at **Dusty's character** as if he's seen a ghost (Twist #3 setup).
-- Brother Emmerick gives them his last, nearly empty **vial of Emberoak Sap**: *"This is how I got out. Don't ask me how; I don't remember. I just know it burns, and it hated that."* (One use. See Session 3.)
+- **Stuart Fritzel** stares at **Dusty's character** as if he's seen a ghost (Twist #3 setup).
+- Brother Jacques gives them his last, nearly empty **pot of Pinnaq**, a little blue-glazed ceramic pot with a spiky crowned lid: *"This is how I got out. Don't ask me how; I don't remember. I just know it burns, and it hated that."* Lift the lid and the smell alone makes your eyes water. (One use. See Session 3.)
 - **The sea-stair:** beneath their smokehouse, a sealed stone stair leads down into the Undercroft. They guard it. They will open it only if the party convinces them they're going down to *end* this, not to enjoy it.
-- 🧊 **Not tonight, not yet.** The stair ends at a sea-cave, and the cave mouth is frozen solid; the stair dead-ends at a wall of black ice. Emmerick: *"We sealed it from above. Winter sealed it from below. When the ice breaks at midnight, the tide comes back and the way opens. Come back then."*
-- 🗺️ **The map push.** Emmerick: *"We got in easy. Getting out cost us everything. Don't go down there without a map."* If they ask, he's heard the mapmaker by the Old Gate has one.
+- 🧊 **Not tonight, not yet.** The stair ends at a sea-cave, and the cave mouth is frozen solid; the stair dead-ends at a wall of black ice. Jacques: *"We sealed it from above. Winter sealed it from below. When the ice breaks at midnight, the tide comes back and the way opens. Come back then."*
+- 🗺️ **The map push.** Jacques: *"We got in easy. Getting out cost us everything. Don't go down there without a map."* If they ask, he's heard the mapmaker by the Old Gate has one.
 - **Gives:** A, B, C, and the warning: *"Don't eat the feast. Don't bathe in the springs. And whatever the Keeper offers you, say no."*
 
 ### Thread 2 — The Cartographers' Guild (by the Old Gate)
@@ -128,11 +128,11 @@ Out on the frozen harbor, **Auntie Fratelli** runs the river thieves from a hous
 
 Late in the night, the Gilded Hand go for the **sea-stair under Ham Point**. They plan to force their way past the Returned with the stolen half-map, so they're in position when the ice breaks at midnight.
 
-This scene comes to the party whatever they did. If they're waiting at Ham Point for midnight, the Gilded Hand walk in on them. If they're waiting at the Frost Docks, a runner from the Returned comes sprinting across the ice: *"They're at the smokehouse. They've got knives."*
+This scene comes to the party whatever they did. If they're waiting at Ham Point for midnight, the Gilded Hand walk in on them. If they're waiting at the Frost Docks, Jon Upsson comes sprinting across the ice: *"They're at the smokehouse. They've got knives."*
 
 🔀 **Party's choice:**
 - **Stop them**: a fight among the smoke racks and hanging hams (smoke gives light obscurement; a cut rope drops a rack of hams on someone: DEX DC 12 or 1d6 and prone). Captain + 3 thugs (*Bandit Captain* at full 65 HP, *Thug* ×1, *Bandits* ×2). Winning gets them the second map half and a note from the Mayor to the Captain 💥: *"See that they reach the Gate. The Keeper grows hungry."*
-- **Chase them**: they've grabbed the vial or an invitation and flee down the Ham Point road. A sled chase down the icy hill (🎲 group checks; 3 successes before 3 failures).
+- **Chase them**: they've grabbed the blue pot or an invitation and flee down the Ham Point road. A sled chase down the icy hill (🎲 group checks; 3 successes before 3 failures).
 - **Team up**: an uneasy alliance. The Captain betrays them in Session 2, or gets saved by them. Your call.
 
 ## Scene 6 — 🔀 The Sinkhole (Cliffhanger)

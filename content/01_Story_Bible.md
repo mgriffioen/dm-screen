@@ -26,13 +26,13 @@ It speaks through a puppet: **Oldmin Paulus, the Keeper**, a weathered, friendly
 
 **Its heart lies beneath the Hound's Hearth**, the one lodge no one is allowed to stay in.
 
-### Its weakness: Emberoak Sap
-The Host has devoured everything for a thousand years. The one thing its gut can't bear is **fire from within**. Long ago, a people who lived in the Undercroft learned this. They tapped three great petrified oaks for a searing red resin, **Emberoak Sap**, and used it to drive the creature back. Their carvings at the Three Oaks show figures pouring red liquid into a vast mouth, and the mouth recoiling.
+### Its weakness: Pinnaq
+The Host has devoured everything for a thousand years. The one thing its gut can't bear is **fire from within**. Long ago, a people who lived in the Undercroft learned this. In a stone still among three great petrified oaks they brewed a syrupy, acrid blue spirit, **Pinnaq**, and sealed it in small ceramic pots: polished blue glaze, with a lid shaped like a spiky green-gold crown. With it they drove the creature back. Their carvings at the Three Oaks show figures tipping little crowned pots into a vast mouth, and the mouth recoiling.
 
-Sources of Emberoak Sap:
-1. **The Returned** (Session 1): their leader keeps one nearly empty vial. *"It's how I got out."* One use.
-2. **The Three Oaks steam hall** (Session 2): the main supply, if the party solves or survives it.
-3. **Dusty's character** woke from his lost years with an empty vial and a burning mouth (see his envelope).
+Sources of Pinnaq:
+1. **The Returned** (Session 1): their leader keeps one nearly empty pot. *"It's how I got out."* One use.
+2. **The Three Oaks steam hall** (Session 2): the old still, and the main supply (three sealed pots), if the party solves or survives it.
+3. **Dusty's character** woke from his lost years with an empty blue pot and a burning mouth (see his envelope).
 
 ### Where it came from: Mother
 Deep in the Undercroft is the fossil of an even larger mimic, with a crude grave marker before it: **HERE LIES MOTHER.** Fresh flowers lie on the stone. The Host is her child. It was alone in the dark for centuries, and it learned that if it becomes the place people love most, they never leave. It isn't only hungry. It's *lonely.* (Use this if you want a sympathetic ending.)
@@ -70,7 +70,7 @@ Three hundred years ago, the city's founders struck a bargain. The Host gives Mi
 | **The Lantern Council** (city government) | Mayor Lorrin Vaughn | Council Hall on Bell Square | Warm, helpful, secretly steering them in | Everything. They send the invitations. |
 | **The Gilded Hand** (rival adventurers) | Captain Renard Belloque | The upper deck of The Two Decks | Smug rivals, possible allies later | Stole half a map; think Shangri-La is a treasure vault |
 | **The Mudlarks** (river thieves' guild) | Auntie Fratelli | A houseboat frozen into the Frost Docks | Transactional; everything costs a favor | Control the old sewer grate into the Undercroft |
-| **The Brotherhood of the Returned** | Brother Emmerick | An old smokehouse on **Ham Point** | Paranoid, desperate | Escaped Shangri-La. Remember fragments. Guard the sea-stair. |
+| **The Brotherhood of the Returned** | Brother Jacques Vanordoh | An old smokehouse on **Ham Point** | Paranoid, desperate | Escaped Shangri-La. Remember fragments. Guard the sea-stair. Members: Brother Simeon Kinge, Brother Jon Upsson, Brother Stuart Fritzel and "Evil" Bil Briegar. |
 | **The Cartographers' Guild** | Ilsabet Quill | A map tower by the Old Gate | Pedantic, curious | Old maps of the Undercroft; can read the old carvings |
 
 ## 💥 Twist Menu — pick 2–3, save the rest
@@ -101,7 +101,9 @@ The adventure is a classic D&D story. A handful of details quietly echo the grou
 - **Oldmin Paulus, the Keeper**, and his little golden cart.
 - **The vale itself**: a lake below a hill of seven lodges, and a raft with a long yellow chute.
 - **The Hound's Hearth**, the lodge nobody stays in.
-- **Ham Point**, the smokehouse headland.
+- **Ham Point**, the smokehouse headland, and the Brotherhood of the Returned: **Brother Jacques Vanordoh**, **Simeon Kinge**, **Jon Upsson**, **Stuart Fritzel** and **"Evil" Bil Briegar**.
+- **Pinnaq**, the syrupy blue spirit in the little blue pot with the spiky crowned lid.
+- **The ladies of the hot spring**: **Hadlee**, **Ashlee**, **Nadja**, **Vanesse** and **Emilie**.
 - **Millhaven**, **The Two Decks** and **Fisherman's Luck**.
 - **"People forget. But they shouldn't."** (Sean's line), scratched inside the Golden Gate.
 - **"I hear it in the deep heart's core"** over Dusty's character's lodge.

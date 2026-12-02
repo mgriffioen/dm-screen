@@ -81,17 +81,17 @@ Every NPC has a **voice/mannerism hook** (something easy to perform), a **want**
 - **The grate is iced shut** until the Mayor breaks the harbor ice at midnight. She'll happily sell passage now for "the minute it opens."
 - **Loot:** The **iron key to the sewer grate**. A **marked deck of cards** (advantage on checks to cheat with it). A strongbox with 60 gp. Robbing her makes every Mudlark in Millhaven an enemy.
 
-### Brother Emmerick — *Leader of the Brotherhood of the Returned, Ham Point*
-![Brother Emmerick](portraits/brother-emmerick.jpg)
-- **Look:** A gaunt monk in his forties with a haunted stare, his skin oddly sunburned and peeling in the dead of winter, his eyebrows singed. Threadbare grey robes and a rope belt; he clutches a worn prayer book and a small vial holding the last drops of glowing ember-red resin. He smells of smoke.
+### Brother Jacques Vanordoh — *Leader of the Brotherhood of the Returned, Ham Point*
+![Brother Jacques Vanordoh](portraits/jacques-vanordoh.jpg)
+- **Look:** A gaunt monk in his forties with a haunted stare, his skin oddly sunburned and peeling in the dead of winter, his eyebrows singed. Threadbare grey robes and a rope belt; he clutches a worn prayer book and a small, polished blue ceramic pot whose lid rises into a spiky crown. He smells of smoke, and faintly of something sweet and acrid.
 - **Voice:** Whispers, then suddenly shouts. Flinches at laughter.
 - **Want:** For someone to finally end it.
-- **Gives:** His last vial of Emberoak Sap.
+- **Gives:** His last pot of Pinnaq.
 - **The sea-stair is frozen** at the bottom until the ice breaks at midnight. He insists they find a map before going down.
 - **Secret:** Recognizes Dusty's character. *"You… you were in the lodge with the verse over the door. Two down from mine."*
 - **Stats:** *Acolyte* (9 HP; *bless*, *cure wounds*, *sanctuary*), plus:
   - **Returned.** Immune to being charmed by the Keeper.
-- **Loot:** His **last vial of Emberoak Sap** (he gives it freely). A **book of names** listing everyone the Returned know went missing. Dusty's character is in it.
+- **Loot:** His **last pot of Pinnaq** (he gives it freely). A **book of names** listing everyone the Returned know went missing. Dusty's character is in it.
 
 ### Ilsabet Quill — *Cartographer, by the Old Gate*
 ![Ilsabet Quill](portraits/ilsabet-quill.jpg)
@@ -161,6 +161,14 @@ Every NPC has a **voice/mannerism hook** (something easy to perform), a **want**
 - **Look:** An elegant nobleman who looks about forty, in aristocratic clothes a century out of date: faded embroidered silk coat, lace cravat, powdered hair tied with a ribbon. He reclines by the lake with a cordial and the vacant smile of a man "just up for the weekend." A pale band on his bare finger shows where a signet ring used to be.
 - **Want:** Nothing. He's content. Show him the House Dray signet ring (from the Gibbering Mouther) and his Contentment drops to 0.
 - **Stats:** *Commoner* (4 HP).
+
+### The Ladies of the Hot Spring — *Hadlee, Ashlee, Nadja, Vanesse and Emilie*
+- **Look:** Five women lounging in the big hot spring below the lodges, flowers in their hair and cordials in their hands, in summer clothes from no year in particular. They're funny, warm and gorgeous, and they look at you as if they've been waiting all day for you to arrive. Their eyes are a little too bright and a little too far away.
+- **Who:** **Hadlee** (organizes everyone), **Ashlee** (keeps the cups full), **Nadja** (wins every argument), **Vanesse** (knows your name and your drink) and **Emilie** (weaves flowers into your hair). Content Guests at Contentment 5. None can say how long she's been here, or where she came from.
+- **Voice:** Laughing, delighted, completely sincere. They finish each other's sentences.
+- **Want:** For the party to stay. Forever, ideally. Starting with "just one more night."
+- **Secret:** Each still holds one sliver of home she can't quite reach. A PC who reminds her of it gets her to stop pitching, and maybe to leave.
+- **Stats:** *Noble* (9 HP, **Persuasion +5**), unarmored (AC 11) and unarmed in the spring. Their pitches are in [04_Session3_ShangriLa.md](04_Session3_ShangriLa.md).
 
 ## Quick NPCs (for improv)
 

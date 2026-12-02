@@ -6,7 +6,7 @@
 
 1. Each player rolls on **"What Did You Do Last Night?"** ([08_Roll_Tables.md](08_Roll_Tables.md)). They wake at the bottom of the sinkhole, bruised, and each discovers a consequence of the festival night.
 2. Anyone who ate at **Fisherman's Luck** makes a DC 12 CON save. On a failure they are poisoned for the first hour (real time).
-3. Note who carries the **Emberoak Sap** vial from Ham Point (if they got it).
+3. Note who carries the **pot of Pinnaq** from Ham Point (if they got it).
 
 ## Map Structure (node-based, not grid)
 
@@ -33,7 +33,7 @@ Keep the dungeon as a **flowchart** of rooms. Draw it on a big sheet or whiteboa
           [10] The Golden Gate
 ```
 
-Players choose a route from 1 to 5 (two of rooms 2/3/4 is typical). **Steer them toward room 4** if they don't have Emberoak Sap; the Returned can say *"The old ones fought it with fire from the oaks."* 🎲 Roll on **Cave Weirdness** whenever they enter a new room or take a short rest. Roll on **Wandering Monsters** on a d6 roll of 1 when they dawdle.
+Players choose a route from 1 to 5 (two of rooms 2/3/4 is typical). **Steer them toward room 4** if they don't have Pinnaq; the Returned can say *"The old ones fought it with the blue fire they brewed among the oaks."* 🎲 Roll on **Cave Weirdness** whenever they enter a new room or take a short rest. Roll on **Wandering Monsters** on a d6 roll of 1 when they dawdle.
 
 **Environmental throughline:** Frost on the walls at the top, then wet rock, then warm stone, then *sand* underfoot by room 7. Somewhere below, faint music. Describe it every room. It should feel like walking from January into July.
 
@@ -58,10 +58,10 @@ Through the Mudlark sewers lies a busy underground fishing camp of **fishfolk** 
 - 💥 **Twist #2 clue: the Mayor's letter.** Whichever way the party came, they find the Gilded Hand's abandoned camp here: a cold fire, a dead scout, and in his coat, the Mayor's letter 📜 (if they didn't already take it off Captain Belloque). Signed only *"C.V."* Let the players make the connection.
 
 ## 4. The Three Oaks
-Three enormous **petrified oaks** grow from the cavern floor, their roots wrapped around an ancient stone **steam hall** built by a forgotten people. Steam pours out. It's *too hot.*
+Three enormous **petrified oaks** grow from the cavern floor, their roots wrapped around an ancient stone **steam hall** built by a forgotten people: a still, its copper long gone green. Steam pours out, sharp and sweet and acrid. It's *too hot.*
 - **Puzzle: The Steam Hall** ([07_Puzzles.md](07_Puzzles.md)). The heat keeps rising every round they stay, but the treasure is inside.
-- **The carvings:** on the oaks, figures pour red liquid into a vast mouth, and the mouth recoils. Encourage the party to make a rubbing or a sketch. Arcana or History DC 15 (or Ilsabet Quill later) reads the inscription: *"Fire of the oak, poured within. The Hungry Vale cannot swallow it."*
-- Reward: **Emberoak Sap** (3 doses) and the **Oakheart Mace**: a *+1 mace* that can cast *bless* once per day.
+- **The carvings:** on the oaks, figures tip small crowned pots into a vast mouth, and the mouth recoils. Encourage the party to make a rubbing or a sketch. Arcana or History DC 15 (or Ilsabet Quill later) reads the inscription: *"Fire of the crowned pot, poured within. The Hungry Vale cannot swallow it."*
+- Reward: **Pinnaq** (3 sealed blue pots, one dose each) and the **Oakheart Mace**: a *+1 mace* that can cast *bless* once per day.
 
 ## 5. The Toll Bridge
 A rickety rope bridge over a deep chasm. Under it lives **Old Bogwhistle Mossback**, a troll who collects tolls.
@@ -107,4 +107,4 @@ Enormous golden doors set into living rock, carved with a perfect spiral. Above 
 
 **End session.** No level-up, and **no long rest**: everyone starts Session 3 with the HP, spell slots, features and conditions they have right now (write them down). That's what makes the lodges tempting. Hand out the **Gate Gifts** over dinner (see [09_Table_Guide.md](09_Table_Guide.md)).
 
-⏱️ **If short on time:** skip room 6 and go straight from the Toll Bridge to the Glass Mere. If running *long*, make room 9 a non-combat check-in. Only skip room 4 if they already have Emberoak Sap.
+⏱️ **If short on time:** skip room 6 and go straight from the Toll Bridge to the Glass Mere. If running *long*, make room 9 a non-combat check-in. Only skip room 4 if they already have Pinnaq.

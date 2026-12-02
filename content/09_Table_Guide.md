@@ -40,16 +40,16 @@ Everyone gets both:
 - **A Memory Token** 📜 (a real coin or trinket to hold). In Session 3, spend it to drop your Contentment by 2, or to gain advantage on one save against the Keeper. *It makes remembering something they can hold.*
 - **One uncommon magic item** from this list (or the Undercroft loot they found): *Wand of Magic Missiles*, *Boots of Striding and Springing*, *Gauntlets of Ogre Power*, *Pearl of Power*, *Periapt of Wound Closure*, *Potion of Greater Healing* ×2, *Bag of Holding*. If a player has their heart set on something else, the [Items page](10_Handouts.md) has 18 more that fit, under *More Magic Items*.
 
-Make sure the party also leaves Session 2 with **at least two doses of Emberoak Sap**. If they don't have it, the Gate Gifts include one vial, "found in a dead Gilded Hand scout's pack."
+Make sure the party also leaves Session 2 with **at least two doses of Pinnaq**. If they don't have it, the Gate Gifts include one pot, "found in a dead Gilded Hand scout's pack."
 
 ## ✉️ Dusty's Secret Envelope
 
 Dusty is the experienced player. Give him a secret, sealed before the weekend:
 
-> 📜 *Your character doesn't remember the last three years. You woke on the frozen riverbank outside Millhaven in a white robe with a gold spiral stitched on it, an empty glass vial in your fist, your mouth burning like you'd swallowed a coal. Sometimes you dream of a hill, a row of cabins, warm water, and a kind old man who never stops smiling. A line of verse comes to you at odd moments, though you don't know where you learned it: "I hear it in the deep heart's core." You have never told anyone. Don't tell the others — yet.*
+> 📜 *Your character doesn't remember the last three years. You woke on the frozen riverbank outside Millhaven in a white robe with a gold spiral stitched on it, an empty little blue clay pot in your fist, its lid crowned with spikes, your mouth burning like you'd swallowed a coal. Sometimes you dream of a hill, a row of cabins, warm water, and a kind old man who never stops smiling. A line of verse comes to you at odd moments, though you don't know where you learned it: "I hear it in the deep heart's core." You have never told anyone. Don't tell the others — yet.*
 
 - Pass him notes with flashbacks at key moments: the Returned recognize him (S1), his handwriting in the Welcome Hall ledger and his reflection at the Glass Mere (S2), the Keeper's *"Your old lodge is just as you left it"* (S3).
-- 🔀 In the finale he **remembers how he escaped**: he poured burning sap into the hot spring's drain. He decides when to tell the others. (If the party is floundering, slip him a note: "You remember now.")
+- 🔀 In the finale he **remembers how he escaped**: he poured burning Pinnaq into the hot spring's drain. He decides when to tell the others. (If the party is floundering, slip him a note: "You remember now.")
 - Ask Dusty to quietly be your **co-pilot** as well: help the new players with their sheets, model good play, and don't steamroll. Experienced players love having a job.
 
 ## 🔮 Erik, the Seer
@@ -111,7 +111,7 @@ Let him decide how his character feels about it (a blessing, a curse, a secret h
 - [ ] **Seer vision notes**: folded index cards, numbered by scene, plus a few blanks
 - [ ] Seven **lodge keys** with carved or drawn sigils (open book, spiral, eye, wave, heart, sun, hound)
 - [ ] Six **Comfort cards**, one per usable lodge, each naming its benefit (handed over when a PC takes the bait; see Session 3)
-- [ ] **7 small glass vials** (corked or screw-cap) for **Emberoak Sap**: 5 filled with red liquid (Three Oaks ×3, Gate Gift backup ×1, spare ×1), 1 with just a little (Brother Emmerick's "nearly empty" vial), 1 left **empty** for Dusty's character
+- [ ] **7 small blue ceramic pots with lids** (blue-glazed, ideally with a spiky crowned lid) for **Pinnaq**: 5 filled with blue liquid (Three Oaks ×3, Gate Gift backup ×1, spare ×1), 1 with just a little (Brother Jacques's "nearly empty" pot), 1 left **empty** for Dusty's character
 - [ ] **6 poker chips** for **Memory Tokens**: one per player (up to 5) + 1 spare
 - [ ] A rubber fish or a tiny treasure chest for the baby mimic
 - [ ] The troll's toll ledger (a real notebook: write down the secrets players tell!)

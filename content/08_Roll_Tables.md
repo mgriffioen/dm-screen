@@ -37,7 +37,7 @@ Feel free to *rig* a roll if a better story is obvious. The dice are there to in
 | 5 | **The Mayor's bonfire speech.** Insight DC 14: he's nervous, and he keeps glancing at the ground. |
 | 6 | **Fortune teller** offers a free reading and tells each PC one true (small) thing about Session 3: "You will see a yellow road into water. Do not take it." |
 | 7 | **The Gilded Hand** show up and sabotage the party (spill drinks, trade insults, steal credit). |
-| 8 | **A member of the Returned** grabs a PC: "Don't eat. Whatever he serves you, DON'T EAT," then runs. |
+| 8 | **"Evil" Bil Briegar of the Returned** grabs a PC: "Don't eat. Whatever he serves you, DON'T EAT," then runs. |
 | 9 | **The band** pulls the PC with the lowest Performance up to sing. |
 | 10 | **A goat** escapes its pen and follows the party for the rest of the adventure. |
 
@@ -94,7 +94,7 @@ Feel free to *rig* a roll if a better story is obvious. The dice are there to in
 
 | d8 | Encounter |
 |---|---|
-| 1 | Tidy Hands (*Crawling Claws* ×4) try to fold your clothes and steal the Emberoak Sap. |
+| 1 | Tidy Hands (*Crawling Claws* ×4) try to fold your clothes and steal the pots of Pinnaq. |
 | 2 | Gilded Hand scouts (*Scout* ×2): fight, bribe, or interrogate. |
 | 3 | *Darkmantle* ×2 |
 | 4 | A pair of kobold deserters (*Kobold* ×2) with one fire-pot between them |

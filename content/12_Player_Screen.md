@@ -76,8 +76,8 @@ Everything in the story worth putting on the **Echo's player screen**, in the or
 
 ### The Three Oaks Carving
 - **When:** Room 4, once someone reads the inscription (Arcana or History DC 15, or Ilsabet later).
-> Figures pour red liquid into a vast mouth, and the mouth recoils.
-> *"Fire of the oak, poured within. The Hungry Vale cannot swallow it."*
+> Figures tip small crowned pots into a vast mouth, and the mouth recoils.
+> *"Fire of the crowned pot, poured within. The Hungry Vale cannot swallow it."*
 
 ### The Steam Hall: Over the Door
 - **When:** Room 4, as they enter. Add the rings once they count them.
@@ -160,6 +160,10 @@ Everything in the story worth putting on the **Echo's player screen**, in the or
 - **When:** Someone looks through the finery in the watchful-eye lodge.
 > Behind the finery, a crate of sky-rockets, stenciled:
 > *"Confiscated from guests."*
+
+### The Ladies of the Hot Spring
+- **When:** Movement 1, as the ladies make their pitches.
+> "You've earned this." · "Stay for the sky-rockets." · "Name one thing up there that's better than this." · "We saved you a spot." · "Isn't it wonderful?"
 
 ### The Reveal
 - **When:** Movement 2, after you've read the box. Cut the lights, then send.

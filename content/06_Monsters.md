@@ -24,7 +24,7 @@ Party: 4–5 PCs, level 3 for the whole weekend. Encounters are tuned for that; 
 | [**The Mourners**](06_Monsters.md#the-mourners) | *Specter* ×2 (only if disturbed) | Ghosts of old guests, humming at the Mother's Grave |
 | [**The Gibbering Mouther of Old Voices**](06_Monsters.md#the-gibbering-mouther-of-old-voices) | *Gibbering Mouther* | A blob of mouths babbling in the voices of guests the Host has swallowed: pleading, laughing, calling out names. Creepy, and full of hints if anyone listens (Insight DC 13). |
 | [**Darkmantles**](06_Monsters.md#darkmantles) | *Darkmantle* ×2 | Disguised as stalactites |
-| [**The Tidy Hands**](06_Monsters.md#the-tidy-hands) | *Crawling Claw* ×6 | White-gloved hands of long-gone vale staff. They try to tidy the party (steal & fold items). **They target the Emberoak Sap.** |
+| [**The Tidy Hands**](06_Monsters.md#the-tidy-hands) | *Crawling Claw* ×6 | White-gloved hands of long-gone vale staff. They try to tidy the party (steal & fold items). **They target the pots of Pinnaq.** |
 | [**Mister Grady**](05_NPCs.md#mister-grady--welcome-hall-mini-boss) | *Doppelganger* | Straw hat, apron, the vale smile. Shapeshifts into people the party has met. |
 | [**The Luggage**](06_Monsters.md#the-luggage) | *Mimic* (adhesive) | A trunk in the Welcome Hall. *"Please, leave your burdens here."* |
 | [**Rust Monster**](06_Monsters.md#rust-monster) | *Rust Monster* | Prowling near the Hall of Doors |
@@ -146,7 +146,7 @@ A picture of each creature to show the table, with a **Look** to read out where 
 
 ### Content Guests
 ![Content Guests](portraits/content-guests.jpg)
-- **Look:** Blissfully happy guests from many races and many centuries (a powdered-wig nobleman, a dwarf in old armor, a halfling in a flower crown) lounging in hot springs and sipping cordials. They all have the same glassy, faraway eyes, and they all turn to look at you at the same moment, still smiling.
+- **Look:** Blissfully happy guests from many races and many centuries (a powdered-wig nobleman, a dwarf in old armor, a halfling in a flower crown, and the five ladies of the big hot spring: Hadlee, Ashlee, Nadja, Vanesse and Emilie) lounging in hot springs and sipping cordials. They all have the same glassy, faraway eyes, and they all turn to look at you at the same moment, still smiling.
 - **Stat block:** *Commoner*
 
 ---
@@ -184,16 +184,16 @@ What the party finds when they search a defeated monster. Mindless or bodiless c
 
 **Look:** Under the torn-open floor of a ruined lodge, a vast cavern of wet pink-and-grey flesh. At its center pulses an enormous heart ringed with teeth and veined with golden light. Thick pseudopods coil out of it, some still shaped like pieces of the resort: a lodge door, a lantern post, a stretch of picnic table. A long yellow tongue curls off into the dark, and above it all, on a pale fleshy cord, hangs the limp puppet of a smiling old groundskeeper in a straw hat.
 
-*Gargantuan monstrosity (shapechanger)*, tuned for 4–5 level-3 PCs (who should have Emberoak Sap and a few magic items by then), plus the lair actions in [04_Session3_ShangriLa.md](04_Session3_ShangriLa.md).
+*Gargantuan monstrosity (shapechanger)*, tuned for 4–5 level-3 PCs (who should have Pinnaq and a few magic items by then), plus the lair actions in [04_Session3_ShangriLa.md](04_Session3_ShangriLa.md).
 
 **AC** 13 **HP** 110 (two phases) **Speed** 0 ft. (it IS the place)
 **STR** 20 (+5) **DEX** 6 (−2) **CON** 18 (+4) **INT** 16 (+3) **WIS** 14 (+2) **CHA** 20 (+5)
 
-**Damage resistances:** acid. **Damage vulnerabilities:** fire *from Emberoak Sap* (it shrugs off ordinary flame; it can't bear fire from within). **Condition immunities:** prone, charmed.
+**Damage resistances:** acid. **Damage vulnerabilities:** fire *from Pinnaq* (it shrugs off ordinary flame; it can't bear fire from within). **Condition immunities:** prone, charmed.
 
 **Adhesive Hospitality.** A creature hit by a Pseudopod is grappled (escape DC 14).
 **The Remembering.** Takes +1d8 psychic damage from the next attack after a player tells a memory of home (see Session 3).
-**Emberoak.** A vial of Emberoak Sap landed in its maw deals 4d10 fire damage and stuns it until the end of its next turn.
+**Pinnaq.** A pot of Pinnaq landed in its maw deals 4d10 fire damage and stuns it until the end of its next turn.
 **Content Guests.** The Heart can't target a creature at Contentment 5. They're already "being digested." (This is creepy and should feel bad.)
 
 **Actions**

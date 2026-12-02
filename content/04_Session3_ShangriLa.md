@@ -49,17 +49,32 @@ Each guest is given a lodge key carved with a sigil. The Keeper drops each guest
 - **The Bonfire Leap** at dusk. Acrobatics DC 12 for glory.
 - **Sky-rockets** over the lake at dusk. Everybody's happy. Everybody. Forever.
 
+### ♨️ The Hot Spring and its ladies
+Below the lodges, ringed with flowers and warm flat stones, steams the biggest of the vale's hot springs. It's full of guests, and the ones who greet the party are five women who have been here so long they've stopped counting: **Hadlee, Ashlee, Nadja, Vanesse and Emilie** ([05_NPCs.md](05_NPCs.md)). They're thrilled to see new faces, and they want the party to **stay**.
+- They're Content Guests (Contentment 5) and, without knowing it, the Host's best hosts. They aren't lying. They truly believe this is the best place in the world, and they're very, very good at making you believe it too.
+- **The pitch:** whenever a PC wanders past the spring, mentions leaving, or goes looking for the missing, one of the ladies makes her case (lines below). She rolls Persuasion (+5) against the PC's WIS save or Insight. If she wins, the PC gains **+1 Contentment** and agrees to stay, at least until after supper. Once per lady per PC; play each one to a different character.
+- **The soak:** climbing in with them heals **2d8 HP** and every ache melts away… **+1 Contentment.** The water tingles pleasantly. (It's a digestive pool. The tingle is the point.)
+- **Turning it around:** ask one of them about her home and she frowns, as if reaching for a word. A PC who tells her a memory of home (theirs or hers) gives the next PC advantage against her pitch. Bringing one of them back to herself works like Mira: Persuasion DC 15, advantage with a memory.
+
+| Lady | At the spring | Her pitch |
+|---|---|---|
+| **Hadlee** | Sprawled on the warmest ledge, organizing everyone's evening | *"You've earned this. Honestly, who's going to miss you for one more night?"* |
+| **Ashlee** | Keeps everyone's cup topped up from a jug that never empties | *"Stay for the sky-rockets. Then decide. Everyone stays for the sky-rockets."* |
+| **Nadja** | Sharp-eyed, wins every argument, floats with her arms folded on the edge | *"Name one thing waiting for you up there that's better than this. Go on. I'll wait."* |
+| **Vanesse** | Warm and teasing, already knows your name and your favorite drink | *"We saved you a spot. We always save you a spot."* |
+| **Emilie** | Dreamy, weaving flowers into everyone's hair | *"I can't even remember what I left behind. Isn't that wonderful?"* |
+
 ### ⭐ The Contentment Track (core mechanic)
 Track each PC's Contentment on a card in front of them (0–5). Players can SEE it, but you don't explain what it means.
 - **+1** for each pleasure, lodge comfort, food, drink or gift accepted.
 - At **3**: disadvantage on WIS saves against the Keeper's charms. They start forgetting small things (*"What was the name of the city you came from? …Hm."*).
 - At **5**: the character *doesn't want to leave*. The player must succeed on a DC 15 WIS save to take any action against Shangri-La.
-- **−1** whenever a character is hurt, scared, angry or homesick, or tastes **Emberoak Sap** (−2, and 1d4 fire damage to yourself).
+- **−1** whenever a character is hurt, scared, angry or homesick, or tastes **Pinnaq** (−2, and 1d4 fire damage to yourself).
 - If the party completed the Glass Mere perfectly, everyone starts at 0 and is "anchored."
 - **Memory Tokens** (the Gate Gifts handed out at dinner): spend one to drop Contentment by 2, or to gain advantage on one save against the Keeper.
 
 ### Finding the Missing
-The party finds **Ferris Vaughn** lounging in a hot spring with a drink, deliriously happy, his skin a little… translucent. He's been here "a long weekend" (actually three weeks; some guests have been here eighty years).
+The party finds **Ferris Vaughn** lounging in the hot spring with the ladies, a drink in his hand, deliriously happy, his skin a little… translucent. He's been here "a long weekend" (actually three weeks; some guests have been here eighty years).
 - 🔀 *(Saved twist #4, not chosen; skip by default.)* He refuses to leave and argues convincingly. 🎲 Persuasion DC 15, or roleplay it out. Reminding him of home gives advantage.
 - Auntie Fratelli's sister, Mira, is here too: twenty years old, sixty years after she arrived.
 
@@ -76,7 +91,7 @@ The party finds **Ferris Vaughn** lounging in a hot spring with a drink, delirio
 
 ## Movement 2 — 💥 The Reveal (≈20 min)
 
-Triggers when someone forces the Hound's Hearth, tries to leave with the missing person, uses Emberoak Sap, or 60 minutes have passed.
+Triggers when someone forces the Hound's Hearth, tries to leave with the missing person, uses Pinnaq, or 60 minutes have passed.
 
 > The music slows… and slows… until the bright tune is a long, low groan. Every guest, every groundskeeper, every smiling face turns toward you at once. The Keeper sighs and takes off his hat. "Leaving early? Ah, that's a shame." Then the hill beneath you **breathes.** The lake drains in a great gurgling swirl. The yellow chute on the raft *uncurls*, wet and pink, and tastes the air. The seven lodges creak and lean inward like teeth. You are not in a valley. You are in a *mouth.*
 
@@ -90,7 +105,7 @@ Triggers when someone forces the Hound's Hearth, tries to leave with the missing
 ## Movement 3 — The Heart & the Escape (≈90 min)
 
 ### Phase A — Fight through the staff
-The Host's puppets attack: **groundskeepers**, **feast mimics**, **towel golems** and **pool horrors** ([06_Monsters.md](06_Monsters.md)). The terrain shifts every round (🎲 **Lair Actions**, below).
+The Host's puppets attack: **groundskeepers**, **feast mimics**, **towel golems** and **pool horrors** ([06_Monsters.md](06_Monsters.md)). The ladies of the hot spring climb out and plead with the party to stop, stay, *just sit down for a minute*, stepping into their path. Each lady can make one more pitch during the fight. Don't hurt them! The terrain shifts every round (🎲 **Lair Actions**, below).
 - 🔥 **The sky-rocket crate** from the watchful-eye lodge can be lit (an action) and aimed: 4d6 fire in a 10-ft area, DEX DC 13 for half. Each PC gets one use.
 
 ### Phase B — The Heart beneath the Hound's Hearth (Boss)
@@ -103,11 +118,11 @@ Once per round, as a bonus action, a player can **tell a short memory of home, o
 
 Introduce it in-world: the first time someone resists or speaks of home, the Heart *flinches*. Let the players figure out the rest.
 
-**🔥 Emberoak Sap**
-- **Hurling a vial into the Heart's open maw** takes an action and a ranged attack (or an Athletics check if they get close). On a hit it deals **4d10 fire damage**, and the Heart is **stunned until the end of its next turn.**
-- **Coating weapons** in sap (a bonus action) adds +1d6 fire damage for 1 minute.
+**🔥 Pinnaq**
+- **Hurling a pot into the Heart's open maw** takes an action and a ranged attack (or an Athletics check if they get close). On a hit it deals **4d10 fire damage**, and the Heart is **stunned until the end of its next turn.**
+- **Coating weapons** in Pinnaq (a bonus action) adds +1d6 fire damage for 1 minute.
 - 🔮 **The Seer feels it coming:** once per round, before the lair action, show Erik the lair action you rolled. If he shouts a warning, one ally has advantage on its save.
-- Dusty's character's buried memory: he *remembers* how he escaped last time. He poured the sap into the hot spring's drain. He decides when to share it.
+- Dusty's character's buried memory: he *remembers* how he escaped last time. He poured the Pinnaq into the hot spring's drain. He decides when to share it.
 
 ### Lair Actions (initiative 20) 🎲 d6
 1. **The Feast Hungers:** tables lash out with tablecloth tongues. DC 13 DEX or restrained.
@@ -128,6 +143,7 @@ They burst out into the Undercroft and climb up into Millhaven just as the festi
 - What happens to Mayor Vaughn and the Lantern Council? They saw him in the vale, so this is the big question. (Justice, a mob, a trial, or the Mayor flees.)
 - Millhaven's luck starts to run out. Did they doom the city or free it?
 - Auntie Fratelli meets her sister again, if they brought Mira home.
+- Any of the ladies of the hot spring who came out blink at the winter sky, start to cry, and then laugh. Each remembers one thing about home, and it's the first thing she asks the party to take her to.
 - 🔮 If Erik's character burns his invitation, the link closes: the visions stop and the cut on his thumb finally heals. (If he keeps it… something on the other side may still be watching.)
 - Each player gets a closing moment: *"What does your character do the next morning?"*
 - 🔀 If they took the peaceful route (saved Twist #8, only if you used it), the vale might still send invitations: just a long weekend, once a year.
