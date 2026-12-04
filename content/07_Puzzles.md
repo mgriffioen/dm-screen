@@ -19,7 +19,7 @@
 
 ## 1. The Steam Hall (Session 2, room 4 — The Three Oaks)
 
-Three petrified oaks surround an ancient stone steam hall, once an elvish distillery. Inside are a sealed chest and three oak roots set into the floor like levers. It's **too hot**, and it gets hotter.
+Three petrified oaks surround an ancient stone steam hall, once an elvish distillery. Inside are the elves' copper still, racks of empty blue pots, a sealed chest on a stepped dais, and three oak roots set into the floor like levers. The racks are dry; the only full pots of Ananasda are in the chest. It's **too hot**, and it gets hotter.
 
 **The heat:** At the start of each round inside, everyone makes a CON save, DC 10 + the number of rounds they've been inside. On a failure they take 1d6 fire damage. On a failure by 5 or more they also gain 1 level of exhaustion.
 
