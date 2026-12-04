@@ -163,8 +163,9 @@ Every NPC has a **voice/mannerism hook** (something easy to perform), a **want**
 - **Stats:** *Commoner* (4 HP).
 
 ### The Ladies of the Hot Spring — *Hadlee, Ashlee, Nadja, Vanesse and Emilie*
+![The Ladies of the Hot Spring](portraits/ladies-of-the-hot-spring.jpg)
 - **Look:** Five women lounging in the big hot spring below the lodges, flowers in their hair and cordials in their hands, in summer clothes from no year in particular. They're funny, warm and gorgeous, and they look at you as if they've been waiting all day for you to arrive. Their eyes are a little too bright and a little too far away.
-- **Who:** **Hadlee** (organizes everyone), **Ashlee** (keeps the cups full), **Nadja** (wins every argument), **Vanesse** (knows your name and your drink) and **Emilie** (weaves flowers into your hair). Content Guests at Contentment 5. None can say how long she's been here, or where she came from.
+- **Who:** **Hadlee** (organizes everyone; auburn curls and red flowers, sprawled on the top ledge), **Ashlee** (keeps the cups full; dark curls, green dress, pouring from the jug), **Nadja** (wins every argument; dark curls and white lilies, arms folded on the edge), **Vanesse** (knows your name and your drink; strawberry-blonde in pink, holding out a cup) and **Emilie** (weaves flowers into your hair; golden hair, lilac dress, making a flower crown). Content Guests at Contentment 5. None can say how long she's been here, or where she came from.
 - **Voice:** Laughing, delighted, completely sincere. They finish each other's sentences.
 - **Want:** For the party to stay. Forever, ideally. Starting with "just one more night."
 - **Secret:** Each still holds one sliver of home she can't quite reach. A PC who reminds her of it gets her to stop pitching, and maybe to leave.
