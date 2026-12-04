@@ -70,7 +70,7 @@ Three hundred years ago, the city's founders struck a bargain. The Host gives Mi
 | **The Lantern Council** (city government) | Mayor Lorrin Vaughn | Council Hall on Bell Square | Warm, helpful, secretly steering them in | Everything. They send the invitations. |
 | **The Gilded Hand** (rival adventurers) | Captain Renard Belloque | The upper deck of The Two Decks | Smug rivals, possible allies later | Stole half a map; think Shangri-La is a treasure vault |
 | **The Mudlarks** (river thieves' guild) | Auntie Fratelli | A houseboat frozen into the Frost Docks | Transactional; everything costs a favor | Control the old sewer grate into the Undercroft |
-| **The Brotherhood of the Returned** | Brother Jacques Vanordoh | An old smokehouse on **Ham Point** | Paranoid, desperate | Escaped Shangri-La. Remember fragments. Guard the sea-stair. Members: Brother Simeon Kinge, Brother Jon Upsson, Brother Stuart Fritzel and "Evil" Bil Briegar. |
+| **The Brotherhood of the Returned** | Brother Jacques Vanordoh | An old smokehouse on **Ham Point** | Paranoid, desperate | Escaped Shangri-La. Remember fragments. Guard the sea-stair. Members: Brother Symon Kyng, Brother Jon Upsson, Brother Stuart Frytz and "Evil" Bil Breeger. |
 | **The Cartographers' Guild** | Ilsabet Quill | A map tower by the Old Gate | Pedantic, curious | Old maps of the Undercroft; can read the old carvings |
 
 ## 💥 Twist Menu — pick 2–3, save the rest
@@ -101,7 +101,7 @@ The adventure is a classic D&D story. A handful of details quietly echo the grou
 - **Oldmin Paulus, the Keeper**, and his little golden cart.
 - **The vale itself**: a lake below a hill of seven lodges, and a raft with a long yellow chute.
 - **The Hound's Hearth**, the lodge nobody stays in.
-- **Ham Point**, the smokehouse headland, and the Brotherhood of the Returned: **Brother Jacques Vanordoh**, **Simeon Kinge**, **Jon Upsson**, **Stuart Fritzel** and **"Evil" Bil Briegar**.
+- **Ham Point**, the smokehouse headland, and the Brotherhood of the Returned: **Brother Jacques Vanordoh**, **Symon Kyng**, **Jon Upsson**, **Stuart Frytz** and **"Evil" Bil Breeger**.
 - **Ananasda**, the syrupy blue spirit in the little blue pot with the spiky crowned lid.
 - **The ladies of the hot spring**: **Hadlee**, **Ashlee**, **Nadja**, **Vanesse** and **Emilie**.
 - **Millhaven**, **The Two Decks** and **Fisherman's Luck**.
