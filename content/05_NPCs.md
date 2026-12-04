@@ -83,7 +83,7 @@ Every NPC has a **voice/mannerism hook** (something easy to perform), a **want**
 
 ### Brother Jacques Vanordoh — *Leader of the Brotherhood of the Returned, Ham Point*
 ![Brother Jacques Vanordoh](portraits/jacques-vanordoh.jpg)
-- **Look:** A gaunt monk in his forties with a haunted stare, his skin oddly sunburned and peeling in the dead of winter, his eyebrows singed. Threadbare grey robes and a rope belt; he clutches a worn prayer book and a small, polished blue ceramic pot whose lid rises into a spiky crown. He smells of smoke, and faintly of something sweet and acrid.
+- **Look:** A gaunt, weathered monk with a haunted upward stare and a long, tangled grey-brown beard, his skin oddly sunburned and peeling in the dead of winter. Threadbare grey robes and a rope belt; he clutches a worn prayer book to his chest and holds up a small blue-glazed elvish pot, patterned in silver, its spiky crowned lid leaking a thin curl of vapor and a faint blue glow. He smells of smoke, and faintly of something sweet and acrid.
 - **Voice:** Whispers, then suddenly shouts. Flinches at laughter.
 - **Want:** For someone to finally end it.
 - **Gives:** His last pot of Ananasda.
