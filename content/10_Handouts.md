@@ -33,12 +33,12 @@ Player-facing cards for everything the party can find, win or be given. On the D
 - **Found:** Hidden in King Chudley's cushion throne
 > A cloudy green flask that smells of the sea, with a tiny fish floating inside. When you drink it, you can breathe underwater for **1 hour**.
 
-### Pinnaq
+### Ananasda
 - **Type:** Alchemical spirit, rare
 - **Charges:** 1 dose per pot
 - **Found:** Brother Jacques Vanordoh (1 dose), the Three Oaks steam hall (3 doses)
-- **Also called:** pot of Pinnaq, pots of Pinnaq
-> A small ceramic pot in a polished blue glaze, its lid rising into a crown of stiff green-gold spikes. Inside sloshes a syrupy, acrid spirit, brewed by a forgotten people in a still among the petrified oaks. One sip burns all the way down like a live coal.
+- **Also called:** pot of Ananasda, pots of Ananasda
+> A small ceramic pot in a polished blue glaze, its lid rising into a crown of stiff green-gold spikes. Inside sloshes a syrupy, acrid spirit, brewed long ago in an elvish distillery among the petrified oaks, deep beneath Millhaven. The blue glaze is elvish work, and so is the recipe; no one has brewed it since. One sip burns all the way down like a live coal.
 >
 > **Drink:** take 1d4 fire damage; your head clears of any charm or comfort.
 > **Coat a weapon** (bonus action): +1d6 fire damage for 1 minute.
@@ -674,7 +674,7 @@ One card per lodge, handed over when a PC takes its bait in Session 3. Each one 
 ### Rubbing of the Three Oaks Carving
 - **Type:** Document
 - **Found:** Made by the players at the Three Oaks
-> A charcoal rubbing of an ancient carving: figures tip small crowned pots into a vast mouth, and the mouth recoils. Beneath it, a line of the old Undercroft script:
+> A charcoal rubbing of an ancient carving: elven figures tip small crowned pots into a vast mouth, and the mouth recoils. Beneath it, a line of the old Undercroft script:
 > *"Fire of the crowned pot, poured within. The Hungry Vale cannot swallow it."*
 
 ## Keepsakes

@@ -94,7 +94,7 @@ Feel free to *rig* a roll if a better story is obvious. The dice are there to in
 
 | d8 | Encounter |
 |---|---|
-| 1 | Tidy Hands (*Crawling Claws* ×4) try to fold your clothes and steal the pots of Pinnaq. |
+| 1 | Tidy Hands (*Crawling Claws* ×4) try to fold your clothes and steal the pots of Ananasda. |
 | 2 | Gilded Hand scouts (*Scout* ×2): fight, bribe, or interrogate. |
 | 3 | *Darkmantle* ×2 |
 | 4 | A pair of kobold deserters (*Kobold* ×2) with one fire-pot between them |

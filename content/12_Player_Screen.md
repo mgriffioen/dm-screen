@@ -76,7 +76,7 @@ Everything in the story worth putting on the **Echo's player screen**, in the or
 
 ### The Three Oaks Carving
 - **When:** Room 4, once someone reads the inscription (Arcana or History DC 15, or Ilsabet later).
-> Figures tip small crowned pots into a vast mouth, and the mouth recoils.
+> Elven figures tip small crowned pots into a vast mouth, and the mouth recoils.
 > *"Fire of the crowned pot, poured within. The Hungry Vale cannot swallow it."*
 
 ### The Steam Hall: Over the Door

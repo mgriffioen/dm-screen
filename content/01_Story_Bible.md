@@ -26,10 +26,10 @@ It speaks through a puppet: **Oldmin Paulus, the Keeper**, a weathered, friendly
 
 **Its heart lies beneath the Hound's Hearth**, the one lodge no one is allowed to stay in.
 
-### Its weakness: Pinnaq
-The Host has devoured everything for a thousand years. The one thing its gut can't bear is **fire from within**. Long ago, a people who lived in the Undercroft learned this. In a stone still among three great petrified oaks they brewed a syrupy, acrid blue spirit, **Pinnaq**, and sealed it in small ceramic pots: polished blue glaze, with a lid shaped like a spiky green-gold crown. With it they drove the creature back. Their carvings at the Three Oaks show figures tipping little crowned pots into a vast mouth, and the mouth recoiling.
+### Its weakness: Ananasda
+The Host has devoured everything for a thousand years. The one thing its gut can't bear is **fire from within**. Long ago, the elves who lived in the Undercroft learned this. They kept a distillery among three great petrified oaks, and in its stone still they brewed a syrupy, acrid blue spirit, **Ananasda**, and sealed it in small ceramic pots: polished blue glaze, with a lid shaped like a spiky green-gold crown. With it they drove the creature back. Their carvings at the Three Oaks show elven figures tipping little crowned pots into a vast mouth, and the mouth recoiling.
 
-Sources of Pinnaq:
+Sources of Ananasda:
 1. **The Returned** (Session 1): their leader keeps one nearly empty pot. *"It's how I got out."* One use.
 2. **The Three Oaks steam hall** (Session 2): the old still, and the main supply (three sealed pots), if the party solves or survives it.
 3. **Dusty's character** woke from his lost years with an empty blue pot and a burning mouth (see his envelope).
@@ -102,7 +102,7 @@ The adventure is a classic D&D story. A handful of details quietly echo the grou
 - **The vale itself**: a lake below a hill of seven lodges, and a raft with a long yellow chute.
 - **The Hound's Hearth**, the lodge nobody stays in.
 - **Ham Point**, the smokehouse headland, and the Brotherhood of the Returned: **Brother Jacques Vanordoh**, **Simeon Kinge**, **Jon Upsson**, **Stuart Fritzel** and **"Evil" Bil Briegar**.
-- **Pinnaq**, the syrupy blue spirit in the little blue pot with the spiky crowned lid.
+- **Ananasda**, the syrupy blue spirit in the little blue pot with the spiky crowned lid.
 - **The ladies of the hot spring**: **Hadlee**, **Ashlee**, **Nadja**, **Vanesse** and **Emilie**.
 - **Millhaven**, **The Two Decks** and **Fisherman's Luck**.
 - **"People forget. But they shouldn't."** (Sean's line), scratched inside the Golden Gate.

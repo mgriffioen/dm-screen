@@ -100,7 +100,7 @@ The party needs to learn: **(A)** Shangri-La lies below the city, through the Un
 - They live among the smell of roasting meat on purpose: it disgusts them, and that reminds them what happened.
 - They remember fragments: *"A hill. Lodges in a row."* *"There's a raft. Don't go down the yellow chute."* *"The old man's cart never leaves tracks."*
 - **Stuart Fritzel** stares at **Dusty's character** as if he's seen a ghost (Twist #3 setup).
-- Brother Jacques gives them his last, nearly empty **pot of Pinnaq**, a little blue-glazed ceramic pot with a spiky crowned lid: *"This is how I got out. Don't ask me how; I don't remember. I just know it burns, and it hated that."* Lift the lid and the smell alone makes your eyes water. (One use. See Session 3.)
+- Brother Jacques gives them his last, nearly empty **pot of Ananasda**, a little blue-glazed ceramic pot with a spiky crowned lid: *"This is how I got out. Don't ask me how; I don't remember. I just know it burns, and it hated that."* Lift the lid and the smell alone makes your eyes water. (One use. See Session 3.)
 - **The sea-stair:** beneath their smokehouse, a sealed stone stair leads down into the Undercroft. They guard it. They will open it only if the party convinces them they're going down to *end* this, not to enjoy it.
 - 🧊 **Not tonight, not yet.** The stair ends at a sea-cave, and the cave mouth is frozen solid; the stair dead-ends at a wall of black ice. Jacques: *"We sealed it from above. Winter sealed it from below. When the ice breaks at midnight, the tide comes back and the way opens. Come back then."*
 - 🗺️ **The map push.** Jacques: *"We got in easy. Getting out cost us everything. Don't go down there without a map."* If they ask, he's heard the mapmaker by the Old Gate has one.

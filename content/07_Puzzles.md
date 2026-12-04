@@ -19,7 +19,7 @@
 
 ## 1. The Steam Hall (Session 2, room 4 — The Three Oaks)
 
-Three petrified oaks surround an ancient stone steam hall, once a still. Inside are a sealed chest and three oak roots set into the floor like levers. It's **too hot**, and it gets hotter.
+Three petrified oaks surround an ancient stone steam hall, once an elvish distillery. Inside are a sealed chest and three oak roots set into the floor like levers. It's **too hot**, and it gets hotter.
 
 **The heat:** At the start of each round inside, everyone makes a CON save, DC 10 + the number of rounds they've been inside. On a failure they take 1d6 fire damage. On a failure by 5 or more they also gain 1 level of exhaustion.
 
@@ -29,11 +29,11 @@ Three petrified oaks surround an ancient stone steam hall, once a still. Inside 
 
 | Approach | Outcome |
 |---|---|
-| Solve the lever order | ✅ The steam stops, the hall cools, and the chest opens: three blue pots of **Pinnaq** + the **Oakheart Mace**. Bonus: the hall becomes a perfect short-rest spot. |
+| Solve the lever order | ✅ The steam stops, the hall cools, and the chest opens: three blue pots of **Ananasda** + the **Oakheart Mace**. Bonus: the hall becomes a perfect short-rest spot. |
 | Wrong order | ⚠️ A steam blast: 2d6 fire in the room (DEX DC 12 half), then they can try again. |
 | **Cool it creatively** (harbor ice, a frozen fish from the festival, *Shape Water*, *Ray of Frost*) | ✅ Buys 2 free rounds per idea. Reward it loudly. |
 | Tough it out and grab the chest | ⚠️ Works, but expect HP loss and maybe exhaustion. The chest is heavy (Athletics DC 12 to drag it out). |
-| Leave | ❌ No mace, no Pinnaq. They'll have only the Returned's single pot. |
+| Leave | ❌ No mace, no Ananasda. They'll have only the Returned's single pot. |
 
 ---
 

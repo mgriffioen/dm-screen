@@ -69,7 +69,7 @@ Track each PC's Contentment on a card in front of them (0–5). Players can SEE 
 - **+1** for each pleasure, lodge comfort, food, drink or gift accepted.
 - At **3**: disadvantage on WIS saves against the Keeper's charms. They start forgetting small things (*"What was the name of the city you came from? …Hm."*).
 - At **5**: the character *doesn't want to leave*. The player must succeed on a DC 15 WIS save to take any action against Shangri-La.
-- **−1** whenever a character is hurt, scared, angry or homesick, or tastes **Pinnaq** (−2, and 1d4 fire damage to yourself).
+- **−1** whenever a character is hurt, scared, angry or homesick, or tastes **Ananasda** (−2, and 1d4 fire damage to yourself).
 - If the party completed the Glass Mere perfectly, everyone starts at 0 and is "anchored."
 - **Memory Tokens** (the Gate Gifts handed out at dinner): spend one to drop Contentment by 2, or to gain advantage on one save against the Keeper.
 
@@ -91,7 +91,7 @@ The party finds **Ferris Vaughn** lounging in the hot spring with the ladies, a 
 
 ## Movement 2 — 💥 The Reveal (≈20 min)
 
-Triggers when someone forces the Hound's Hearth, tries to leave with the missing person, uses Pinnaq, or 60 minutes have passed.
+Triggers when someone forces the Hound's Hearth, tries to leave with the missing person, uses Ananasda, or 60 minutes have passed.
 
 > The music slows… and slows… until the bright tune is a long, low groan. Every guest, every groundskeeper, every smiling face turns toward you at once. The Keeper sighs and takes off his hat. "Leaving early? Ah, that's a shame." Then the hill beneath you **breathes.** The lake drains in a great gurgling swirl. The yellow chute on the raft *uncurls*, wet and pink, and tastes the air. The seven lodges creak and lean inward like teeth. You are not in a valley. You are in a *mouth.*
 
@@ -118,11 +118,11 @@ Once per round, as a bonus action, a player can **tell a short memory of home, o
 
 Introduce it in-world: the first time someone resists or speaks of home, the Heart *flinches*. Let the players figure out the rest.
 
-**🔥 Pinnaq**
+**🔥 Ananasda**
 - **Hurling a pot into the Heart's open maw** takes an action and a ranged attack (or an Athletics check if they get close). On a hit it deals **4d10 fire damage**, and the Heart is **stunned until the end of its next turn.**
-- **Coating weapons** in Pinnaq (a bonus action) adds +1d6 fire damage for 1 minute.
+- **Coating weapons** in Ananasda (a bonus action) adds +1d6 fire damage for 1 minute.
 - 🔮 **The Seer feels it coming:** once per round, before the lair action, show Erik the lair action you rolled. If he shouts a warning, one ally has advantage on its save.
-- Dusty's character's buried memory: he *remembers* how he escaped last time. He poured the Pinnaq into the hot spring's drain. He decides when to share it.
+- Dusty's character's buried memory: he *remembers* how he escaped last time. He poured the Ananasda into the hot spring's drain. He decides when to share it.
 
 ### Lair Actions (initiative 20) 🎲 d6
 1. **The Feast Hungers:** tables lash out with tablecloth tongues. DC 13 DEX or restrained.

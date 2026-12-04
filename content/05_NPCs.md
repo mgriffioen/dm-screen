@@ -86,12 +86,12 @@ Every NPC has a **voice/mannerism hook** (something easy to perform), a **want**
 - **Look:** A gaunt monk in his forties with a haunted stare, his skin oddly sunburned and peeling in the dead of winter, his eyebrows singed. Threadbare grey robes and a rope belt; he clutches a worn prayer book and a small, polished blue ceramic pot whose lid rises into a spiky crown. He smells of smoke, and faintly of something sweet and acrid.
 - **Voice:** Whispers, then suddenly shouts. Flinches at laughter.
 - **Want:** For someone to finally end it.
-- **Gives:** His last pot of Pinnaq.
+- **Gives:** His last pot of Ananasda.
 - **The sea-stair is frozen** at the bottom until the ice breaks at midnight. He insists they find a map before going down.
 - **Secret:** Recognizes Dusty's character. *"You… you were in the lodge with the verse over the door. Two down from mine."*
 - **Stats:** *Acolyte* (9 HP; *bless*, *cure wounds*, *sanctuary*), plus:
   - **Returned.** Immune to being charmed by the Keeper.
-- **Loot:** His **last pot of Pinnaq** (he gives it freely). A **book of names** listing everyone the Returned know went missing. Dusty's character is in it.
+- **Loot:** His **last pot of Ananasda** (he gives it freely). A **book of names** listing everyone the Returned know went missing. Dusty's character is in it.
 
 ### Ilsabet Quill — *Cartographer, by the Old Gate*
 ![Ilsabet Quill](portraits/ilsabet-quill.jpg)
