@@ -55,7 +55,7 @@ Through the Mudlark sewers lies a busy underground fishing camp of **fishfolk** 
 - The fishfolk are friendly traders and will cook you a meal. 🎲 It's delicious. DC 12 CON or poisoned for 1 hour. (They never get sick. They've adapted.)
 - 💥 **Clue:** the stream flows *up* from below. It's warm and smells faintly of roasting meat. They call their catch "the Keeper's fish" and leave offerings for "the Old Man of the Lake."
 - **Gorm the Garbage Oracle:** in a side chamber lives an *Otyugh*. It's telepathic and *chatty*, and it trades information for interesting garbage. Fighting it is optional; it's rebuilt as a CR 2 Otyugh for this party, and it begs for a deal once it's hurt.
-- 💥 **Twist #2 clue: the Mayor's letter.** Whichever way the party came, they find the Gilded Hand's abandoned camp here: a cold fire, a dead scout, and in his coat, the Mayor's letter 📜 (if they didn't already take it off Captain Belloque). Signed only *"C.V."* Let the players make the connection.
+- 💥 **Twist #2 clue: the Mayor's letter.** Whichever way the party came, they find the Gilded Hand's abandoned camp here: a cold fire, a dead scout, and in his coat, the Mayor's letter 📜 (if they didn't already take it off Captain Belloque). Signed only *"B.A."* Let the players make the connection.
 
 ## 4. The Three Oaks
 Three enormous **petrified oaks** grow from the cavern floor, their roots wrapped around an ancient stone **steam hall** built by the elves who once lived down here: their distillery, its copper still long gone green. Steam pours out, sharp and sweet and acrid. It's *too hot.*

@@ -14,7 +14,7 @@
  * Bump VERSION when adding or renaming a campaign file so the new list is
  * precached; ordinary edits to existing files arrive on their own.
  */
-const VERSION = "last-resort-v34";
+const VERSION = "last-resort-v35";
 const CONTENT = [
   "00_README.md", "01_Story_Bible.md", "02_Session1_Millhaven.md", "03_Session2_Undercroft.md",
   "04_Session3_ShangriLa.md", "05_NPCs.md", "06_Monsters.md", "07_Puzzles.md", "08_Roll_Tables.md",
@@ -35,11 +35,11 @@ const MAPS = [
 // in place of the tall one (index.html sends portraits/wide/<name>.jpg whenever it exists).
 const PORTRAIT_NAMES = [
   "gorian-dray", "auntie-fratelli", "baby-mimic", "truck", "jacques-vanordoh",
-  "bullywugs", "content-guests", "lorrin-vaughn", "feast-mimics", "fishfolk",
+  "bullywugs", "content-guests", "biff-aurelio", "feast-mimics", "fishfolk",
   "gilded-hand-crew", "gorm", "groundskeepers", "heart-of-shangri-la", "ilsabet-quill", "king-chudley",
   "lantern-imps", "little-fessrik", "mira-fratelli", "old-bogwhistle-mossback", "oldmin-paulus",
   "renard-belloque", "snik", "the-luggage", "mister-grady", "tidy-hands",
-  "ferris-vaughn", "towel-golems", "wren", "ladies-of-the-hot-spring",
+  "sose-aurelio", "towel-golems", "wren", "ladies-of-the-hot-spring",
 ];
 const PORTRAITS = PORTRAIT_NAMES.map(f => "portraits/" + f + ".jpg");
 const WIDE = PORTRAIT_NAMES.map(f => "portraits/wide/" + f + ".jpg");

@@ -25,7 +25,7 @@ Everything in the story worth putting on the **Echo's player screen**, in the or
 
 ### The Mayor's Offer
 - **When:** Scene 3, once the Mayor names his price.
-> Find Ferris Vaughn. Bring him home.
+> Find Sose Aurelio. Bring him home.
 > The Lantern Council will pay 500 gold.
 
 ### Festival Contests on Bell Square
@@ -55,7 +55,7 @@ Everything in the story worth putting on the **Echo's player screen**, in the or
 - **When:** Scene 5 (on Captain Belloque) or Session 2, room 3 (on the dead scout).
 > *Captain —*
 > *The rest of your fee on delivery. See that they reach the Gate. The Keeper grows hungry, and the harbor ice must break on time.*
-> *— C.V.*
+> *— B.A.*
 
 ### The Fall
 - **When:** Scene 6, the last line of the session.

@@ -59,9 +59,9 @@ The city watch arrives, escorting the Mayor.
 
 ## Scene 3 — The Mayor's Request
 
-**Mayor Lorrin Vaughn**, head of the Lantern Council, is delighted by the party. Very warm. Too warm.
+**Mayor Biff Aurelio**, head of the Lantern Council, is delighted by the party. Very warm. Too warm.
 
-> "Invitations! Then the old stories are true. Listen. My nephew, Ferris, received one of those cards three weeks ago. He went looking for Shangri-La and never came back. Find him. Bring him home. The Council will pay you 500 gold, and Millhaven will owe you its thanks."
+> "Invitations! Then the old stories are true. Listen. My son, Sose, received one of those cards three weeks ago. He went looking for Shangri-La and never came back. Find him. Bring him home. The Council will pay you 500 gold, and Millhaven will owe you its thanks."
 
 💥 *Secret:* The Mayor sent the invitations and wants the party to go in, so he'll make the path *easy*, suspiciously easy. Plant one tiny clue: his signet ring bears the same **spiral** as the invitations. (🎲 DC 15 Perception; reward the first player who notices. Confirm nothing.)
 - 🔮 **The Seer's first vision:** when the Mayor shakes hands, pass Erik a note: *"His spiral ring is warm. For a heartbeat you hear something huge breathing, far below the city."*

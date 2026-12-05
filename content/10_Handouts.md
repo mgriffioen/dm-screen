@@ -472,7 +472,7 @@ Eighteen more official **uncommon** items from the *Dungeon Master's Guide* that
 ### Spiral Signet Ring
 - **Type:** Key item
 - **Value:** 100 gp
-- **Found:** Mayor Lorrin Vaughn
+- **Found:** Mayor Biff Aurelio
 > A gold signet ring bearing a perfect spiral, the same spiral as on your invitations. Pressed into the wax of the Lantern Council vault's door, it opens.
 
 ### Brass Service Bell
@@ -560,7 +560,7 @@ One card per lodge, handed over when a PC takes its bait in Session 3. Each one 
 
 ### Golden Invitation
 - **Type:** Invitation
-- **Found:** Every PC; Captain Belloque; Ferris Vaughn; Gorm's midden
+- **Found:** Every PC; Captain Belloque; Sose Aurelio; Gorm's midden
 > *By the hand of the Keeper,*
 > *you are bidden to Shangri-La,*
 > *where summer never ends and no heart is heavy.*
@@ -572,14 +572,14 @@ One card per lodge, handed over when a PC takes its bait in Session 3. Each one 
 - **Found:** Captain Belloque, or the Gilded Hand camp in the Fishfolk Camp
 > *Captain —*
 > *The rest of your fee on delivery. See that they reach the Gate. The Keeper grows hungry, and the harbor ice must break on time.*
-> *— C.V.*
+> *— B.A.*
 
 ### Gilded Hand Map Scrap
 - **Type:** Map fragment
 - **Found:** The Banner Run contest; a dropped Gilded Hand pack in the Undercroft
 - **Also called:** map scrap, crude map
-> A torn corner of a hand-copied map, smudged with tallow. An arrow points down from a grate marked **"FROST DOCKS"** to a scrawl of tunnels, and someone has circled a spot near the bottom and written ***"GATE?? — ask C.V."***
-- **DM:** "C.V." is Mayor Lorrin Vaughn. A clue that the Gilded Hand and the Mayor are working together.
+> A torn corner of a hand-copied map, smudged with tallow. An arrow points down from a grate marked **"FROST DOCKS"** to a scrawl of tunnels, and someone has circled a spot near the bottom and written ***"GATE?? — ask B.A."***
+- **DM:** "B.A." is Mayor Biff Aurelio. A clue that the Gilded Hand and the Mayor are working together.
 
 ### Hall of Five Doors
 - **Type:** Puzzle handout
@@ -601,7 +601,7 @@ One card per lodge, handed over when a PC takes its bait in Session 3. Each one 
 
 ### The Council Ledger
 - **Type:** Document
-- **Found:** Mayor Lorrin Vaughn
+- **Found:** Mayor Biff Aurelio
 - **Also called:** council ledger
 > A leather-bound ledger stamped with a gold spiral. Thirty years of names in the Mayor's neat hand, each beside a date and one word: *"Delivered."*
 
@@ -682,10 +682,10 @@ One card per lodge, handed over when a PC takes its bait in Session 3. Each one 
 ### Silver Pocket Watch
 - **Type:** Keepsake
 - **Value:** 25 gp
-- **Found:** Ferris Vaughn
+- **Found:** Sose Aurelio
 - **Also called:** pocket watch
-> An engraved silver pocket watch, stopped at a quarter past four. The inside of the lid reads: *"For Ferris. Come home for supper. — Mum."*
-- **DM:** Showing it to Ferris gives advantage on the check to bring him home.
+> An engraved silver pocket watch, stopped at a quarter past four. The inside of the lid reads: *"For Sose. Come home for supper. — Mum."*
+- **DM:** Showing it to Sose gives advantage on the check to bring him home.
 
 ### Fratelli Music Box
 - **Type:** Keepsake

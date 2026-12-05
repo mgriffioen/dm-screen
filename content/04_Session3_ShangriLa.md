@@ -74,7 +74,7 @@ Track each PC's Contentment on a card in front of them (0–5). Players can SEE 
 - **Memory Tokens** (the Gate Gifts handed out at dinner): spend one to drop Contentment by 2, or to gain advantage on one save against the Keeper.
 
 ### Finding the Missing
-The party finds **Ferris Vaughn** lounging in the hot spring with the ladies, a drink in his hand, deliriously happy, his skin a little… translucent. He's been here "a long weekend" (actually three weeks; some guests have been here eighty years).
+The party finds **Sose Aurelio** lounging in the hot spring with the ladies, a drink in his hand, deliriously happy, his skin a little… translucent. He's been here "a long weekend" (actually three weeks; some guests have been here eighty years).
 - 🔀 *(Saved twist #4, not chosen; skip by default.)* He refuses to leave and argues convincingly. 🎲 Persuasion DC 15, or roleplay it out. Reminding him of home gives advantage.
 - Auntie Fratelli's sister, Mira, is here too: twenty years old, sixty years after she arrived.
 
@@ -95,7 +95,7 @@ Triggers when someone forces the Hound's Hearth, tries to leave with the missing
 
 > The music slows… and slows… until the bright tune is a long, low groan. Every guest, every groundskeeper, every smiling face turns toward you at once. The Keeper sighs and takes off his hat. "Leaving early? Ah, that's a shame." Then the hill beneath you **breathes.** The lake drains in a great gurgling swirl. The yellow chute on the raft *uncurls*, wet and pink, and tastes the air. The seven lodges creak and lean inward like teeth. You are not in a valley. You are in a *mouth.*
 
-💥 **Twist #2: the Mayor is here.** As the lake drains, the party spots **Mayor Vaughn** on a lounger at the water's edge in a white robe with a gold spiral, a drink in his hand. He came down by his own road to "renew the bargain" and deliver them in person. Play him tragic (horrified: *"It was supposed to be painless!"*) or slimy (*"Nothing personal, friends. Millhaven needs its luck."*), whichever you picked in [05_NPCs.md](05_NPCs.md). In the fight, **The Bargain** protects him from the Heart; he flees for the Gate when it starts to go badly. If the party catches him, his ledger and signet ring set up the epilogue.
+💥 **Twist #2: the Mayor is here.** As the lake drains, the party spots **Mayor Aurelio** on a lounger at the water's edge in a white robe with a gold spiral, a drink in his hand. He came down by his own road to "renew the bargain" and deliver them in person. Play him tragic (horrified: *"It was supposed to be painless!"*) or slimy (*"Nothing personal, friends. Millhaven needs its luck."*), whichever you picked in [05_NPCs.md](05_NPCs.md). In the fight, **The Bargain** protects him from the Heart; he flees for the Gate when it starts to go badly. If the party catches him, his ledger and signet ring set up the epilogue.
 
 💥 Saved twists (not chosen; use only if the table needs a jolt):
 - **Twist #5:** Captain Belloque is in a hot spring, half-dissolved and smiling: *"I got out once. I came back. You will too."*
@@ -140,7 +140,7 @@ When the Heart drops, the vale convulses, gags, and starts to **spit everything 
 ## Epilogue
 
 They burst out into the Undercroft and climb up into Millhaven just as the festival ends. The harbor ice, broken by the hammer, is drifting out to sea. For the first time in three hundred years, the city will have to make its own luck.
-- What happens to Mayor Vaughn and the Lantern Council? They saw him in the vale, so this is the big question. (Justice, a mob, a trial, or the Mayor flees.)
+- What happens to Mayor Aurelio and the Lantern Council? They saw him in the vale, so this is the big question. (Justice, a mob, a trial, or the Mayor flees.)
 - Millhaven's luck starts to run out. Did they doom the city or free it?
 - Auntie Fratelli meets her sister again, if they brought Mira home.
 - Any of the ladies of the hot spring who came out blink at the winter sky, start to cry, and then laugh. Each remembers one thing about home, and it's the first thing she asks the party to take her to.

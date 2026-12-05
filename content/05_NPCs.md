@@ -18,23 +18,23 @@ Every NPC has a **voice/mannerism hook** (something easy to perform), a **want**
   - **"Stay a While."** One creature that can hear him makes a DC 14 WIS save or gains +1 Contentment.
 - **Loot:** The **golden cart's gilding**: peel it off for 2d10 × 10 gp of real gold leaf (the cart underneath is ordinary wood). His **ring of lodge keys** opens every lodge except the Hound's Hearth.
 
-### Mayor Lorrin Vaughn — *Quest-giver & hidden villain*
-![Mayor Lorrin Vaughn](portraits/lorrin-vaughn.jpg)
+### Mayor Biff Aurelio — *Quest-giver & hidden villain*
+![Mayor Biff Aurelio](portraits/biff-aurelio.jpg)
 - **Look:** A well-fed mayor in his fifties with ruddy cheeks, a grey-shot beard and a politician's smile that doesn't reach his worried eyes. Fur-trimmed burgundy coat, gold chain of office, too many rings. One is a silver signet engraved with a perfect spiral, and his other hand keeps half covering it.
 - **Voice:** Politician; laughs at his own jokes; pats shoulders; says "friend" too often.
 - **Want:** Keep Millhaven lucky; keep the bargain alive.
 - **Secret:** Sends the invitations. Genuinely torn about it, or not at all (your call: tragic or slimy?).
 - **Stats:** *Noble* (AC 15, 9 HP), plus:
-  - **The Bargain.** In the vale the Keeper protects him: the Heart's pseudopods never target Vaughn unless he's the last one left.
+  - **The Bargain.** In the vale the Keeper protects him: the Heart's pseudopods never target Aurelio unless he's the last one left.
   - A coward in a fight. He calls for the watch and runs.
 - **Loot:** The **spiral signet ring**: proof of the bargain, and the key that opens the Lantern Council vault. The **Council ledger** listing every invitation sent for thirty years (enough to bring down the Council). A purse of 35 gp.
 
-### Ferris Vaughn — *The one to rescue*
-![Ferris Vaughn](portraits/ferris-vaughn.jpg)
+### Sose Aurelio — *The one to rescue*
+![Sose Aurelio](portraits/sose-aurelio.jpg)
 - **Look:** A lanky nineteen-year-old with messy dark curls, chest-deep in a steaming hot spring, raising a cup of golden cordial like a toast. His half smile is blissed out and his eyes are glassy. His silver pocket watch hangs forgotten from a rock beside the pool.
-- **Relation:** The Mayor's nephew, nineteen, restless, bored of Millhaven.
+- **Relation:** The Mayor's son, nineteen, restless, bored of Millhaven.
 - **In Shangri-La:** Blissed out in a hot spring with a drink; speaks only in compliments.
-- **Secret:** He wasn't sent. He *volunteered*, to spite his uncle. (Or his uncle sent him *as payment*.)
+- **Secret:** He wasn't sent. He *volunteered*, to spite his father. (Or his father sent him *as payment*.)
 - **Stats:** *Commoner* (4 HP). In the vale he's at Contentment 5 and fights to stay, unarmed.
 - **Loot:** His late mother's **engraved silver pocket watch** (25 gp, but worth far more as a reminder of home: showing it to him gives advantage on the Persuasion check to bring him back). His own **golden invitation**.
 
