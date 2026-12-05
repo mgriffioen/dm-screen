@@ -16,7 +16,7 @@ Feel free to *rig* a roll if a better story is obvious. The dice are there to in
 | 2 | ✅ "The Mudlarks hold a sewer grate on the Frost Docks nobody's opened in fifty years. Auntie Fratelli will play you cards for it. Not that it's any use till the ice breaks." |
 | 3 | ⚠️ "Shangri-La's a treasure vault. The Gilded Hand are going after it tonight." |
 | 4 | ❌ "Shangri-La is up in the mountains. Everyone knows that." |
-| 5 | ✅ "The Mayor's son vanished three weeks back. Mayor doesn't seem *that* upset." |
+| 5 | ✅ "The Mayor's nephew vanished three weeks back. Mayor doesn't seem *that* upset." |
 | 6 | ⚠️ "The harbor ice always breaks right on time. Three hundred years. Lucky town." (True… and not luck.) |
 | 7 | ✅ "Eat at Fisherman's Luck if you like. Just don't plan anything for the morning." |
 | 8 | ✅ "Burn one of those golden cards and it smells like a roast." |
