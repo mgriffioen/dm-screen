@@ -16,7 +16,7 @@
  *
  * Bump VERSION when adding or renaming a file of The Last Resort, or adding an adventure.
  */
-const VERSION = "dm-screen-v1";
+const VERSION = "dm-screen-v2";
 
 // ---------- The Last Resort (plain files) ----------
 const LR = "the-last-resort/";
