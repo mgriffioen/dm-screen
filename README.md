@@ -53,7 +53,7 @@ The Last Resort's files are not encrypted; anyone who knows their address can op
 
 Same engine as The Last Resort (stat blocks, tap-to-roll, initiative and party, the Echo Show link, the player screen, SpellMaster printing), with:
 
-- **Story pages by floor**: The Job, Ground Floor, Upper Floors, Below, Conclusion. Book text is unchanged; 🪶 marks what was written for this table (the falling star, the gricks in the deadfall, Elra coming along, Vasil's reward), and 🎭 marks open slots to fill in.
+- **Story pages by floor**: The Job, Ground Floor, Upper Floors, Below, Conclusion. The book's text plus the falling star, the gricks in the deadfall, Elra coming along and Vasil's reward; 🎭 marks open slots to fill in. Each floor's at-a-glance table links every area to its section.
 - **Drawer trackers**: Eldritch Surge (roll the d4, the 10-minute clock, the statue in D24, a log), the Ritual in D27 (Markos's steps, the four crystals' HP, faltering), Mansion rooms visited and flags, and Elra's hints.
 - **Skins**: *Manor* (candlelit gothic) for the house and *Far Realm* (violet and sick green) for Below. The other skins are still in 🎨.
 - The Echo link uses the same address as The Last Resort. The Echo's Sound tab is still The Last Resort's for now.
